@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wise Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<style>
+@keyframes slide {
+  0% { transform: translateX(0); }
+  45% { transform: translateX(0); }
+  50% { transform: translateX(-50%); }
+  95% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+.animate-slide {
+  animation: slide 8s infinite ease-in-out;
+}
+</style>
+<body class="font-sans text-gray-900">
+
+<!-- ================= HEADER ================= -->
+  <header class="w-full bg-[#9FE870]">
+    <div class="max-w-6xl mx-auto flex justify-between items-center py-6 px-6">
+<!-- Logo -->
+      <div class="font-extrabold text-xl tracking-tight text-gray-900">
+        WISE
+      </div>
+<!-- Navigation -->
+      <nav class="hidden md:flex gap-10 text-sm font-medium">
+        <a href="#" class="hover:underline">Personal</a>
+        <a href="#" class="hover:underline">Business</a>
+        <a href="#" class="hover:underline">Platform</a>
+      </nav>
+<!-- Right Menu -->
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#" class="hover:underline">Help</a>
+        <a href="#" class="hover:underline">Log in</a>
+        <button class="bg-black text-white px-4 py-2 rounded-full text-sm">
+          Sign up
+        </button>
+      </div>
+    </div>
+  </header>
+<!-- ================= HERO SECTION ================= -->
+  <section class="bg-[#9FE870] pt-16 pb-24">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        WISE IS BUILT TO <br>
+        SAVE YOU MONEY
+      </h1>
+      <p class="text-gray-800 mb-6 text-sm md:text-base">
+        Other providers hide fees in the exchange rate to charge you more.
+        Not Wise. See our great rates and low, clear prices.
+      </p>
+      <a href="#" class="underline font-medium text-sm"> Switch to Wise Business → </a>
+    </div>
+<!-- Card Section -->
+    <div class="max-w-md mx-auto mt-14 bg-white rounded-2xl shadow-lg overflow-hidden">
+      <div class="divide-y text-left">
+        <div class="p-5 hover:bg-gray-50 cursor-pointer flex justify-between items-center">
+          <div>
+            <h3 class="font-semibold">Send money</h3>
+            <p class="text-sm text-gray-500">Make fast global transfers</p>
+          </div>
+          <span>→</span>
+        </div>
+        <div class="p-5 hover:bg-gray-50 cursor-pointer flex justify-between items-center">
+          <div>
+            <h3 class="font-semibold">Receive money</h3>
+            <p class="text-sm text-gray-500">Get paid like a local</p>
+          </div>
+          <span>→</span>
+        </div>
+        <div class="p-5 hover:bg-gray-50 cursor-pointer flex justify-between items-center">
+          <div>
+            <h3 class="font-semibold">Convert money</h3>
+            <p class="text-sm text-gray-500">Exchange at real rates</p>
+          </div>
+          <span>→</span>
+        </div>
+        <div class="p-5 hover:bg-gray-50 cursor-pointer flex justify-between items-center">
+          <div>
+            <h3 class="font-semibold">Use the Wise Multi-Currency Card</h3>
+            <p class="text-sm text-gray-500">Spend worldwide</p>
+          </div>
+          <span>→</span>
+        </div>
+      </div>
+    </div>
+<!-- Features -->
+   <div class="max-w-4xl mx-auto mt-16 grid md:grid-cols-3 gap-10 text-center px-6">
+  <div>
+    <div class="w-12 h-12 bg-white rounded-full mx-auto mb-4 flex items-center justify-center text-xl">
+      💰
+    </div>
+    <h4 class="font-semibold mb-2">Truly transparent pricing</h4>
+    <p class="text-sm text-gray-700">
+      Always know what you're paying upfront.
+    </p>
+  </div>
+  <div>
+    <div class="w-12 h-12 bg-white rounded-full mx-auto mb-4 flex items-center justify-center text-xl">
+      💱
+    </div>
+    <h4 class="font-semibold mb-2">Fair exchange rates</h4>
+    <p class="text-sm text-gray-700">
+      The same rate you see on Google.
+    </p>
+  </div>
+  <div>
+    <div class="w-12 h-12 bg-white rounded-full mx-auto mb-4 flex items-center justify-center text-xl">
+      🪙
+    </div>
+    <h4 class="font-semibold mb-2">Convert more, save more</h4>
+    <p class="text-sm text-gray-700">
+      Discounts when converting often.
+    </p>
+  </div>
+</div>
+  </section>
+<!-- ================= FEES SECTION ================= -->
+  <section class="bg-[#F3F4F3] py-24">
+  <div class="max-w-4xl mx-auto px-6">
+    <!-- Title -->
+    <h2 class="text-4xl font-extrabold text-center mb-16 tracking-tight">
+      FEES AT A GLANCE
+    </h2>
+    <div class="space-y-14">
+<!-- Registering -->
+      <div>
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-9 h-9 rounded-full border flex items-center justify-center text-sm">
+            ↗
+          </div>
+          <h3 class="font-semibold text-lg">Registering with Wise</h3>
+        </div>
+        <div class="border-t border-gray-300">
+          <div class="flex justify-between py-6 text-sm">
+            <span>Register for a Wise account</span>
+            <span class="text-green-600 font-medium">Free</span>
+          </div>
+        </div>
+      </div>
+<!-- Sending Money -->
+      <div>
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-9 h-9 rounded-full border flex items-center justify-center text-sm">
+            💸
+          </div>
+          <h3 class="font-semibold text-lg">Sending money</h3>
+        </div>
+        <div class="border-t border-gray-300">
+          <div class="flex justify-between py-6 text-sm border-b border-gray-200">
+            <div>
+              <p class="font-medium">Sending money</p>
+              <p class="text-gray-500 text-xs">Fee varies by currency</p>
+            </div>
+            <span class="font-medium">From 0.57%</span>
+          </div>
+        </div>
+      </div>
+<!-- Spending with card -->
+      <div>
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-9 h-9 rounded-full border flex items-center justify-center text-sm">
+            💳
+          </div>
+          <h3 class="font-semibold text-lg">Spending with your card</h3>
+        </div>
+        <div class="border-t border-gray-300 divide-y divide-gray-200 text-sm">
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">Withdrawing 100 USD per month per account</p>
+              <p class="text-gray-500 text-xs">2 or less withdrawals</p>
+            </div>
+            <span class="text-green-600 font-medium">Free</span>
+          </div>
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">ATM fees over 100 USD per month per account</p>
+              <p class="text-gray-500 text-xs">+ 1.50 USD per withdrawal</p>
+            </div>
+            <span class="font-medium">2%</span>
+          </div>
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">Topping up external e-wallets</p>
+              <p class="text-gray-500 text-xs">
+                Applies to transactions including topping up e-wallets
+              </p>
+            </div>
+            <span class="font-medium">2%</span>
+          </div>
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">Getting the Wise Multi-Currency Card</p>
+              <p class="text-gray-500 text-xs">No subscription fees</p>
+            </div>
+            <span class="font-medium">9 USD</span>
+          </div>
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">Converting money</p>
+              <p class="text-gray-500 text-xs">Fee varies by currency</p>
+            </div>
+            <span class="font-medium">From 0.57%</span>
+          </div>
+          <div class="flex justify-between py-6">
+            <div>
+              <p class="font-medium">Pay with the Wise Multi-Currency Card</p>
+              <p class="text-gray-500 text-xs">
+                Spend funds in your account online, in-store and abroad safely
+              </p>
+            </div>
+            <span class="text-green-600 font-medium">Free</span>
+          </div>
+        </div>
+      </div>
+<!-- Holding money -->
+      <div>
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-9 h-9 rounded-full border flex items-center justify-center text-sm">
+            🏦
+          </div>
+          <h3 class="font-semibold text-lg">Holding money in your account</h3>
+        </div>
+        <div class="border-t border-gray-300">
+          <div class="flex justify-between py-6 text-sm">
+            <span>Holding money in your account</span>
+            <span class="text-green-600 font-medium">Free</span>
+          </div>
+        </div>
+      </div>
+<!-- ================= Receiving Money ================= -->
+<div>
+  <div class="flex items-center gap-4 mb-6">
+    <div class="w-9 h-9 rounded-full border flex items-center justify-center text-sm">
+      ↓
+    </div>
+    <h3 class="font-semibold text-lg">Receiving money</h3>
+  </div>
+
+  <div class="border-t border-gray-300 divide-y divide-gray-200 text-sm">
+<!-- Account details -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Getting account details to receive in 24 currencies
+        </p>
+        <a href="#" class="text-green-700 underline text-xs">
+          Learn more
+        </a>
+      </div>
+      <span class="text-green-600 font-medium">Free</span>
+    </div>
+<!-- Domestic payments -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Receiving domestic payments (non-Swift / non-wire)
+        </p>
+        <p class="text-gray-500 text-xs">
+          Receive AUD, CAD, EUR, GBP, HUF, NZD, SGD, TRY, USD
+        </p>
+      </div>
+      <span class="text-green-600 font-medium">Free</span>
+    </div>
+<!-- USD wire -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Receiving USD wire and Swift payments
+        </p>
+        <p class="text-gray-500 text-xs">Fixed fee per payment</p>
+      </div>
+      <span class="font-medium">6.11 USD</span>
+    </div>
+    <!-- GBP Swift -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Receiving GBP Swift payments
+        </p>
+        <p class="text-gray-500 text-xs">Fixed fee per payment</p>
+      </div>
+      <span class="font-medium">2.16 GBP</span>
+    </div>
+<!-- EUR Swift -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Receiving EUR Swift payments
+        </p>
+        <p class="text-gray-500 text-xs">Fixed fee per payment</p>
+      </div>
+      <span class="font-medium">2.39 EUR</span>
+    </div>
+
+<!-- Additional currencies -->
+    <div class="flex justify-between py-6">
+      <div>
+        <p class="font-medium">
+          Receiving Swift payments in an additional 20 currencies
+        </p>
+        <a href="#" class="text-green-700 underline text-xs">
+          See how much they cost here
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Regulatory Link -->
+  <div class="mt-10 text-center">
+    <a href="#" class="text-green-800 underline text-sm font-medium">
+      View in the regulator's standardized format
+    </a>
+  </div>
+</div>
+<!-- ================= PAY BETWEEN FRIENDS ================= -->
+<section class="bg-[#F3F4F3] py-24">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+<!-- LEFT : AUTO PLAY IMAGE SLIDER -->
+    <div class="relative overflow-hidden rounded-2xl h-[520px]">
+      <div class="flex w-[200%] h-full animate-slide">
+ <!-- Image 1 -->
+        <div class="w-1/2 h-full">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf"
+               class="w-full h-full object-cover"
+               alt="">
+        </div>
+<!-- Image 2 -->
+        <div class="w-1/2 h-full">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+               class="w-full h-full object-cover"
+               alt="">
+        </div>
+      </div>
+    </div>
+<!-- RIGHT : CONTENT -->
+    <div>
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+        PAY EVEN LESS <br>
+        BETWEEN FRIENDS
+      </h2>
+      <p class="text-gray-600 mb-8 max-w-md">
+        Both on Wise? It's free to send or receive the same currency between
+        contacts on Wise. If you need to send a different currency, sending
+        straight to their Wise account is cheaper.
+      </p>
+      <button class="bg-[#9FE870] hover:bg-green-400 transition px-6 py-3 rounded-full font-medium">
+        Sign up today
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER (WISE STYLE) ================= -->
+<footer class="bg-[#F5F5F4] pt-24 pb-16 text-[13px] text-gray-700">
+  <div class="max-w-6xl mx-auto px-6">
+<!-- Top Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-x-16 gap-y-12">
+<!-- Column 1 -->
+      <div>
+        <h4 class="font-medium text-gray-900 mb-4">Company and team</h4>
+        <ul class="space-y-2 text-gray-600">
+          <li><a href="#" class="hover:underline">Company and team</a></li>
+          <li><a href="#" class="hover:underline">Security</a></li>
+          <li><a href="#" class="hover:underline">Press</a></li>
+          <li><a href="#" class="hover:underline">Careers</a></li>
+          <li><a href="#" class="hover:underline">Service status</a></li>
+          <li><a href="#" class="hover:underline">Investor relations</a></li>
+          <li><a href="#" class="hover:underline">Affiliates and partnerships</a></li>
+          <li><a href="#" class="hover:underline">Help centre</a></li>
+          <li><a href="#" class="hover:underline">Reviews</a></li>
+          <li><a href="#" class="hover:underline">Accessibility</a></li>
+          <li><a href="#" class="hover:underline">Feature availability checker</a></li>
+        </ul>
+      </div> 
+<!-- Column 2 -->
+      <div>
+        <h4 class="font-medium text-gray-900 mb-4">Wise Products</h4>
+        <ul class="space-y-2 text-gray-600">
+          <li><a href="#" class="hover:underline">International money transfer</a></li>
+          <li><a href="#" class="hover:underline">Wise account</a></li>
+          <li><a href="#" class="hover:underline">International debit card</a></li>
+          <li><a href="#" class="hover:underline">Large amount transfer</a></li>
+          <li><a href="#" class="hover:underline">Receive money</a></li>
+          <li><a href="#" class="hover:underline">Assets</a></li>
+          <li><a href="#" class="hover:underline">Wise Platform</a></li>
+          <li><a href="#" class="hover:underline">Wise Business</a></li>
+          <li><a href="#" class="hover:underline">Mass payments</a></li>
+          <li><a href="#" class="hover:underline">Accept card payments</a></li>
+        </ul>
+      </div>
+<!-- Column 3 -->
+      <div>
+        <h4 class="font-medium text-gray-900 mb-4">Resources</h4>
+        <ul class="space-y-2 text-gray-600">
+          <li><a href="#" class="hover:underline">News and blog</a></li>
+          <li><a href="#" class="hover:underline">Research privacy policy</a></li>
+          <li><a href="#" class="hover:underline">Currency converter</a></li>
+          <li><a href="#" class="hover:underline">International stock ticker</a></li>
+          <li><a href="#" class="hover:underline">Swift/BIC codes</a></li>
+          <li><a href="#" class="hover:underline">IBAN codes</a></li>
+          <li><a href="#" class="hover:underline">Rate alerts</a></li>
+          <li><a href="#" class="hover:underline">Compare exchange rates</a></li>
+          <li><a href="#" class="hover:underline">Incorporate your company</a></li>
+          <li><a href="#" class="hover:underline">Business Calculators</a></li>
+        </ul>
+      </div>
+<!-- Column 4 -->
+      <div>
+        <h4 class="font-medium text-gray-900 mb-4">Follow us</h4>
+        <div class="flex gap-4 text-gray-600">
+          <a href="#" class="hover:text-black">Facebook</a>
+          <a href="#" class="hover:text-black">X</a>
+          <a href="#" class="hover:text-black">Instagram</a>
+          <a href="#" class="hover:text-black">YouTube</a>
+        </div>
+      </div>
+    </div>
+<!-- Divider -->
+<div class="border-t border-gray-300 mt-16 mb-12"></div>
+<!-- Bottom Section -->
+    <div class="flex flex-col md:flex-row md:justify-between gap-12">
+<!-- Logo -->
+    <div class="text-2xl font-extrabold tracking-tight text-gray-900">
+        wise
+      </div>
+<!-- Legal Links -->
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-x-16 gap-y-4 text-gray-600 text-[13px]">
+        <div class="space-y-2">
+          <a href="#" class="hover:underline block">Legal</a>
+          <a href="#" class="hover:underline block">Complaints</a>
+          <a href="#" class="hover:underline block">Intellectual property</a>
+        </div>
+        <div class="space-y-2">
+          <a href="#" class="hover:underline block">Privacy policy</a>
+          <a href="#" class="hover:underline block">Country site map</a>
+        </div>
+        <div class="space-y-2">
+          <a href="#" class="hover:underline block">Cookie Policy</a>
+          <a href="#" class="hover:underline block">Modern slavery statement</a>
+        </div>
+      </div>
+    </div>
+<!-- Copyright & Disclaimer -->
+    <div class="mt-20 text-center text-[12px] text-gray-500 leading-relaxed space-y-4 max-w-3xl mx-auto">
+      <p>© Wise Payments Limited 2026</p>
+      <p>
+        Wise is authorised by the Financial Conduct Authority under the
+        Electronic Money Regulations 2011, Firm Reference 900507,
+        for the issuing of electronic money.
+      </p>
+      <p>
+        All investment services are provided by the respective Wise Assets entity
+        in your location.
+      </p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
